@@ -14,7 +14,7 @@ PARASECT confidence scores reflect how many of the 1000 trees in the forest pred
 
 If desired, both PARAS and PARASECT can be prompted to return more than 1 substrate prediction, sorted by their confidence score in descending order. This can give a broader overview of the types of substrates that are recognised, especially for A-domains for which no confident prediction can be given.<br />
 
-To find information on installing, running, and re-training PARAS and PARASECT, please navigate the pages listed below.
+To find more information on installing, running, and re-training PARAS and PARASECT, please navigate the pages listed below.
 
 [[Installation]]<br />
 [[Running PARAS]]<br />
