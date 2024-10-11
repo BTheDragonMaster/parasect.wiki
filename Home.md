@@ -1,3 +1,5 @@
-# Predicting adenylation domain selectivity with PARAS and PARASECT
+### Predicting adenylation domain selectivity with PARAS and PARASECT
 
 To find information on installing, running, and re-training PARAS and PARASECT, please navigate the pages listed below.
+
+[[Installation]]
