@@ -3,3 +3,6 @@
 To find information on installing, running, and re-training PARAS and PARASECT, please navigate the pages listed below.
 
 [[Installation]]
+[[Running PARAS]]
+[[Running PARASECT]]
+[[Retraining PARAS and PARASECT]]
