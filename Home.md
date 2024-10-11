@@ -19,5 +19,5 @@ To find more information on installing, running, and re-training PARAS and PARAS
 [[Installation]]<br />
 [[Running PARAS]]<br />
 [[Running PARASECT]]<br />
-[[Retraining PARAS and PARASECT]]<br />
-[[Interpreting PARAS and PARASECT output]]<br />
+[[Retraining]]<br />
+[[Interpreting output]]<br />
