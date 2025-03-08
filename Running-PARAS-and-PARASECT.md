@@ -75,7 +75,7 @@ Note that, if substrate names are passed with the -substrate_names argument, the
 
 ### Input data
 
-The input file must be either in .fasta or .gbk format. .fasta files must contain protein sequences. Note that PARAS extracts the A-domains from whole protein sequences, so the user does not need to extract A-domains prior to running PARAS. Example input data can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data).
+The input file must be either in .fasta or .gbk format. .fasta files must contain protein sequences. Note that PARAS extracts the A-domains from whole protein sequences, so the user does not need to extract A-domains prior to running PARAS. Example input data can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data). These files can easily be replaced with the user's own input data.
 
 ### Output files
 
