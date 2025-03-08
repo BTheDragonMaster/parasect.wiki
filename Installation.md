@@ -17,9 +17,9 @@ pip install numpy==1.25.2
 #### Install PARAS and PARASECT
 
 ```
-
 git clone https://github.com/BTheDragonMaster/parasect.git
 ```
+
 Download models from [Zenodo](https://zenodo.org/records/13165500), and move them to parasect/paras/models/random_forest/:
 
 ```
@@ -32,6 +32,9 @@ parasect/
                 model.paras
                 model.parasect
 
+```
+
+Then install the software:
 ```
 cd parasect
 pip install .
