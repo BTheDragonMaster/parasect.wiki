@@ -48,22 +48,22 @@ paras -h
 parasect -h
 ```
 
-Standard PARAS run
+Standard PARAS run:
 ```
 paras -i paras/data/sequence_data/sequences/reference_sequence.fasta -o ../test
 ```
 
-Standard PARASECT run
+Standard PARASECT run:
 ```
 parasect -i paras/data/sequence_data/sequences/reference_sequence.fasta -o ../test
 ```
 
-PARAS run with structure-guided feature extraction
+PARAS run with structure-guided feature extraction:
 ```
 paras -i paras/data/sequence_data/sequences/reference_sequence.fasta -o ../test -j structure_extraction -p
 ```
 
-PARASECT run with custom SMILES
+PARASECT run with custom SMILES:
 ```
 parasect -i paras/data/sequence_data/sequences/reference_sequence.fasta -o ../test -exclude_standard_substrates -j custom_smiles -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F"
 ```
