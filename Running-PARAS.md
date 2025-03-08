@@ -6,10 +6,10 @@ After installing, PARAS can be run on Windows, MacOS, and Linux systems. A stand
 Required arguments:
 
 ```
--h, --help        show this help message and exit
   -i I              Path to input fasta or gbk file.
   -o O              Path to output directory.
 ```
+
 
 Optional arguments:
 
@@ -17,7 +17,7 @@ Optional arguments:
   -h, --help        Show help message and exit
   -v                Verbose: If given, print progress
 
-  -n N              Number of top predictions to report. Default: 1
+  -n N              Number of top predictions to report. Default: 3
   -p                Use structure-guided profile alignment instead of HMM for active site extraction
   -all_substrates   If specified, PARAS classifier that was trained on all 252 substrates is used. 
                     Default uses classifier trained on 34 validated structures.
@@ -34,26 +34,52 @@ Optional arguments:
   -s2 S2            If specified, use as this as a separator between domain text and number in the header. Default: '_'
   -s3 S3            If specified, use as this as a separator between the A-domain coordinates in the header. Default: '-'
 
-  -one_hot          If given, PARAS uses one-hot encoding instead of physicochemical properties to make predictions
-
   -c C              Path to custom model to run. Must be trained with scikit-learn v1.2.0 on a valid protein sequence.
   -l L              Length of input sequences. Only required when custom model is run.
 
 
 ```
 
+### Input data
+
+The input file must be either in .fasta or .gbk format. .fasta files must contain protein sequences. Note that PARAS extracts the A-domains from whole protein sequences, so the user does not need to extract A-domains prior to running PARAS. Example input data can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data).
+
+### Output files
+
+PARAS produces 1-4 output files, depending on the arguments given. A standard run includes only 1 output file, containing the predictions
+and their probabilities. Optional arguments can be passed to produce additional output files, containing the 34-amino acid extended active site signatures the model was trained on (-save_extended), the 10-amino acid active site signature also known as the Stachelhaus code (-save_signatues), and the core sequence of the A-domain extracted by the pHMM (-save_domains).
+
+### Example runs
 
 Standard PARAS run:
 ```
-paras -i paras/data/sequence_data/sequences/reference_sequence.fasta -o ../test
+paras -i example_input.fasta -o example_output
 ```
+
+PARAS run using the model trained on 252 substrates (recommended if uncommon substrates are expected):
+
+```
+paras -i example_input.fasta -o example_output -all_substrates
+```
+
+Standard PARAS run from .gbk file (e.g. MIBiG cluster gbk or antiSMASH output):
+
+```
+paras -i example_input.gbk -f gbk -o example_output
+```
+
+
 
 PARAS run with structure-guided feature extraction:
 ```
-paras -i paras/data/sequence_data/sequences/reference_sequence.fasta -o ../test -j structure_extraction -p
+paras -i example_input.fasta -o example_output -p
 ```
 
+Note: these runs will overwrite output from each previous step. Pass the -j argument with a label of your choice to produce separate files, e.g.:
 
+```
+paras -i example_input.fasta -o example_output -j standard
+```
 
 ## Running PARAS on the web page
 
