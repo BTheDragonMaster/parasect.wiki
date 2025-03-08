@@ -79,7 +79,7 @@ The input file must be either in .fasta or .gbk format. .fasta files must contai
 
 ### Output files
 
-PARAS produces 1-4 output files, depending on the arguments given. A standard run includes only 1 output file, containing the predictions
+PARAS and PARASECT produce 1-4 output files, depending on the arguments given. A standard run includes only 1 output file, containing the predictions
 and their probabilities. Optional arguments can be passed to produce additional output files, containing the 34-amino acid extended active site signatures the model was trained on (-save_extended), the 10-amino acid active site signature also known as the Stachelhaus code (-save_signatues), and the core sequence of the A-domain extracted by the pHMM (-save_domains).
 
 ### Example runs
@@ -113,12 +113,31 @@ PARAS run reporting the top 10 predictions (instead of the standard 3):
 paras -i example_input.fasta -o example_output -n 10
 ```
 
+Standard PARASECT run:
+```
+parasect -i example_input.fasta -o example_output
+```
+
+PARASECT run with custom substrate names only:
+```
+parasect -i example_input.fasta -o example_output -exclude_standard_substrates -substrate_names kynurenine "3R-methylglutamic acid"
+```
+
+PARASECT run with custom SMILES and standard 34 substrates:
+```
+parasect -i example_input.fasta -o example_output -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F"
+```
+
+PARASECT run with custom SMILES only:
+```
+parasect -i example_input.fasta -o example_output -exclude_standard_substrates -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F"
+```
+
 
 Note: these runs will overwrite output from each previous step. Pass the -j argument with a label of your choice to produce separate files, e.g.:
 
 ```
 paras -i example_input.fasta -o example_output -j standard
 ```
-
 
 
