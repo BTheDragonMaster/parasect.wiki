@@ -4,7 +4,7 @@ PARAS and PARASECT are adenylation domain (A-domain) selectivity predictors that
 
 PARAS makes predictions based on a 34 amino acid active site signature of an A-domain alone. From this signature, each of the 1000 decision trees in the random forest predicts a substrate. An overall prediction is reached through majority consensus, and the proportion of trees agreeing with that consensus is returned as a confidence score. E.g., if 560 trees predict that the substrate is alanine, and the remaining 440 trees predict glycine, PARAS will return alanine as the predicted substrate with a confidence score of 0.56. <br />
 
-PARAS can be run in two modes: normal mode, which is restricted to predictions of 34 commonly occurring substrates for which enough training data was available for model validation; and all-substrate mode, which can predict any of the 252 substrates in our dataset. Model choice depends on the specific system that is being studied (for more information, see [[Running PARAS]]).
+PARAS can be run in two modes: normal mode, which is restricted to predictions of 34 commonly occurring substrates for which enough training data was available for model validation; and all-substrate mode, which can predict any of the 252 substrates in our dataset. Model choice depends on the specific system that is being studied.
 
 ### PARASECT
 
@@ -17,7 +17,6 @@ If desired, both PARAS and PARASECT can be prompted to return more than 1 substr
 To find more information on installing, running, and re-training PARAS and PARASECT, please navigate the pages listed below.
 
 [[Installation]]<br />
-[[Running PARAS]]<br />
-[[Running PARASECT]]<br />
+[[Running PARAS and PARASECT]]<br />
 [[Retraining]]<br />
 [[Interpreting output]]<br />
