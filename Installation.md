@@ -42,7 +42,7 @@ pip install .
 
 Testing your installation (note: the first time running PARAS or PARASECT may take a while; subsequent runs will be much faster):
 
-Help menus
+Help menus:
 ```
 paras -h
 parasect -h
