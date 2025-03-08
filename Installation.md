@@ -14,7 +14,7 @@ pip install numpy==1.25.2
 
 ```
 
-#### Install PARASECT
+#### Install PARAS and PARASECT
 
 ```
 
