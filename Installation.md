@@ -1,6 +1,5 @@
-Installation time: ~10 minutes
-
 ### Installing PARAS and PARASECT from source
+Installation time: ~10 minutes
 
 #### Install dependencies
 
