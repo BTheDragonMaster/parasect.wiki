@@ -12,7 +12,6 @@ pip install joblib
 pip install scikit-learn==1.2.0
 pip install biopython==1.80
 pip install numpy==1.25.2
-
 ```
 
 #### Install PARAS and PARASECT
