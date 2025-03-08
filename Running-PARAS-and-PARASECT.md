@@ -82,7 +82,7 @@ The input file must be either in .fasta or .gbk format. .fasta files must contai
 PARAS and PARASECT produce 1-4 output files, depending on the arguments given. A standard run includes only 1 output file, containing the predictions
 and their probabilities. Optional arguments can be passed to produce additional output files, containing the 34-amino acid extended active site signatures the model was trained on (-save_extended), the 10-amino acid active site signature also known as the Stachelhaus code (-save_signatues), and the core sequence of the A-domain extracted by the pHMM (-save_domains).
 
-More information on interpreting the output can be found here.
+For more information, refer to [[Interpreting output]].
 
 ### Example runs
 
