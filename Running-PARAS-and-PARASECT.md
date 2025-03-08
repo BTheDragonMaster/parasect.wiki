@@ -6,17 +6,19 @@ The easiest way to run PARAS and PARASECT is from our webpage at [paras.bioinfor
 
 The input must be either in .fasta or .gbk format. .fasta files must contain protein sequences. The user can either upload an input file, or paste the contents of the file directly by selecting the 'Paste data' option. **Note that PARAS extracts A-domains from whole protein sequences, so the user does not need to extract A-domains prior to running PARAS.** Example input data can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data).
 
-### Options
+### Settings
 
-The web-version of PARAS and PARASECT can be run in different modes.
+The web-version of PARAS and PARASECT can be run with various options. These can be accessed by clicking on the 'settings' button. 
 
-### Advanced options
+The most important option, relevant to both PARAS and PARASECT, is the extraction mode of the 34 amino acids of the extended active site signature. By toggling the 'use structure-guided profile alignment' option, this extraction is done using a structure alignment as guide for a profile alignment with Muscle. **Note that this option is much slower, reducing the run-time from ~3ms per A-domain to ~2s per A-domain**.
 
-## Running PARAS from the command line
+The PARASECT model can be run with user-uploaded SMILES strings representing substrates, which it will then predict the interaction score for with all A-domains in the input data. These SMILES can be uploaded in a tab-separated file (either with header of without), listing the name of the substrate in the first column and the SMILES string in the second. An example input SMILES file can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data/example_smiles.tsv). The user can additionally choose to only run PARASECT on the user-uploaded SMILES, or to additionally run PARASECT on all 34 default (and validated) substrates. **Note: if the input file contains no header, make sure to untick the 'Uploaded custom substrates file has a header line with column names' option**.
 
-For finer control of the behaviour of PARAS, or for integrating PARAS into your own pipelines and software, we have also made PARAS available as a python package with a command line interface.
+## Running PARAS and PARASECT from the command line
 
-After installing, PARAS can be run on Windows, MacOS, and Linux systems. A standard run takes ~3ms per A-domain to run. Note that the first run after loading the environment may be significantly slower as all libraries need to be loaded in.
+For finer control of the behaviour of PARAS and PARASECT, or for integrating either model into your own pipelines and software, we have also made PARAS available as a python package with a command line interface.
+
+After installing, both PARAS and PARASECT can be run on Windows, MacOS, and Linux systems. A standard run takes ~3ms per A-domain to run. Note that the first run after loading the environment may be significantly slower as all libraries need to be loaded in.
 
 ### Arguments
 Required arguments:
@@ -35,8 +37,6 @@ Optional arguments:
 
   -n N              Number of top predictions to report. Default: 3
   -p                Use structure-guided profile alignment instead of HMM for active site extraction
-  -all_substrates   If specified, PARAS classifier that was trained on all 252 substrates is used. 
-                    Default uses classifier trained on 34 validated structures.
 
   -j J              Job name (string), pasted at the start of each output file produced by PARAS. Especially important
                     if other PARAS/PARASECT runs already exist in the output folder.
@@ -49,12 +49,29 @@ Optional arguments:
   -s1 S1            If specified, use as this as a separator in the header. Default: '|'
   -s2 S2            If specified, use as this as a separator between domain text and number in the header. Default: '_'
   -s3 S3            If specified, use as this as a separator between the A-domain coordinates in the header. Default: '-'
+```
+
+PARAS-specific arguments:
+
+```
+  -all_substrates   If specified, PARAS classifier that was trained on all 252 substrates is used. 
+                    Default uses classifier trained on 34 validated structures.
 
   -c C              Path to custom model to run. Must be trained with scikit-learn v1.2.0 on a valid protein sequence.
   -l L              Length of input sequences. Only required when custom model is run.
+```
 
+PARASECT-specific arguments:
 
 ```
+  -exclude_standard_substrates
+                        Don't run predictions for the default substrates included in PARASECT
+  -substrate_names [SUBSTRATE_NAMES ...]
+                        Additional substrate names to be considered for substrate prediction. Use full names, such as 'proline'.
+  -smiles [SMILES ...]  SMILES strings of substrates to be considered for substrate prediction.
+```
+
+Note that, if substrate names are passed with the -substrate_names argument, they must be from [this list](https://github.com/BTheDragonMaster/parasect/blob/master/paras/data/compound_data/smiles.txt).
 
 ### Input data
 
