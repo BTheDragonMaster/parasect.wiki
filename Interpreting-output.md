@@ -9,7 +9,7 @@ The A-domain identifier comprises the name of the protein as specified in the in
 Example: 
 dptA domain 1 (611-944)
 
-This is the first A-domain in the dptA protein, located at amino acids 611-944.
+This is the first A-domain in the dptA protein, which spans residues 611-944.
 
 #### 2. Active site signature
 
