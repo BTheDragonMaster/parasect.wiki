@@ -29,13 +29,12 @@ This field shows an image of the substrate that is selected in the dropdown menu
 
 The field at the bottom consists of four buttons that copy the indicated sequence to the clipboard:
 
-**SEQUENCE**: core sequence of the A-domain extracted by the pHMM of [Rausch et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1253831/)
-
-**SIGNATURE**: 10 specificity-conferring residues as identified by [Stachelhaus et al.](https://pubmed.ncbi.nlm.nih.gov/10421756/) and [Challis et al.](https://pubmed.ncbi.nlm.nih.gov/10712928/)
-
-**SMILES**: chemical structure of substrate selected under field 3 in [SMILES](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html) format
-
-**EXT. SIGNATURE**: 34-residue extended active site signature used to by PARAS and PARASECT to make a prediction 
+| Button | Description |
+| :--- | :--- | 
+| SEQUENCE  | core sequence of the A-domain extracted by the pHMM of [Rausch et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1253831/) | 
+| SIGNATURE | 10 specificity-conferring residues as identified by [Stachelhaus et al.](https://pubmed.ncbi.nlm.nih.gov/10421756/) and [Challis et al.](https://pubmed.ncbi.nlm.nih.gov/10712928/) | 
+| SMILES | chemical structure of substrate selected under field 3 in [SMILES](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html) format | 
+| EXT. SIGNATURE | 34-residue extended active site signature used to by PARAS and PARASECT to make a prediction |
 
 
 ### Understanding command line output
