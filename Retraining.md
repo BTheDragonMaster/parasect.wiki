@@ -37,6 +37,8 @@ Training time: <20s
 python paras/scripts/machine_learning/random_forest/run_random_forest.py -threads -1 -substrates paras/data/compound_data/included_substrates.txt -d paras/data/parasect_dataset.txt -f paras/data/sequence_data/sequences/active_site_34_hmm.fasta -mode train -train_data paras/data/domain_list.txt -type tandem -morgan paras/data/compound_data/fingerprints.txt -o paras/models/random_forest/model.parasect -sampling under_sample
 ```
 
+### Installing the models
+
 After retraining any of the models, run:
 
 ```
