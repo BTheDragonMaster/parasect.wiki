@@ -7,7 +7,11 @@ pip install pandas
 
 PARAS and PARASECT can be retrained with the [following script](https://github.com/BTheDragonMaster/parasect/blob/master/paras/scripts/machine_learning/random_forest/run_random_forest.py):
 
-To add training data, add extracted 34 amino acid extended active sites to the [following file](https://github.com/BTheDragonMaster/parasect/blob/master/paras/data/sequence_data/sequences/active_site_34_hmm.fasta) (extended active sites can be easily obtained by running PARAS or PARASECT with the -save_extended option).
+To add training data, add extracted 34 amino acid extended active sites to the [following file](https://github.com/BTheDragonMaster/parasect/blob/master/paras/data/sequence_data/sequences/active_site_34_hmm.fasta) (extended active sites can be easily obtained by running PARAS or PARASECT with the -save_extended option). Next, add the A-domain identifier (formatted as protein_name.An, with n the index of the A-domain in the protein), the A-domain sequence, and the A-domain specificity/specificities to [this file](https://github.com/BTheDragonMaster/parasect/blob/master/paras/data/parasect_dataset.txt). Then, add the A-domain identifier to the following two files: [domain_list](https://github.com/BTheDragonMaster/parasect/blob/master/paras/data/domain_list.txt) and [trustworthy_domains](https://github.com/BTheDragonMaster/parasect/blob/master/paras/data/trustworthy_domains.txt) **Note that the A-domain identifier MUST MATCH across all files.**
+
+### Adding a domain that selects a new substrate
+
+TODO
 
 Then, navigate to the parasect parent folder:
 
