@@ -18,7 +18,7 @@ The PARASECT model can be run with user-uploaded SMILES strings representing sub
 
 For finer control of the behaviour of PARAS and PARASECT, or for integrating either model into your own pipelines and software, we have also made PARAS available as a python package with a command line interface.
 
-After installing, both PARAS and PARASECT can be run on Windows, MacOS, and Linux systems. A standard run takes ~3ms per A-domain to run. Note that the first run after loading the environment may be significantly slower as all libraries need to be loaded in.
+PARAS and PARASECT can be installed and run on Windows, MacOS, and Linux systems. A standard run takes ~3ms per A-domain to run. Note that the first run after loading the environment may be significantly slower as all libraries need to be loaded in.
 
 ### Arguments
 Required arguments:
