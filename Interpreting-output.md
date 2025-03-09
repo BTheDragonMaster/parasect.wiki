@@ -1,4 +1,4 @@
-### Understanding .json output
+### Understanding web-app output
 
 On the PARAS/PARASECT [web-app](paras.bioinformatics.nl), results for each A-domain are reported separately. Each result contains 5 fields:
 
@@ -25,7 +25,19 @@ The predicted substrates are represented from high to low confidence in the drop
 
 This field shows an image of the substrate that is selected in the dropdown menu in field 3.
 
-#### 5. Buttons to
-### Understanding .txt output
+#### 5. Buttons for copying protein sequences and SMILES
+
+The field at the bottom consists of four buttons that copy the indicated sequence to the clipboard:
+
+**SEQUENCE**: core sequence of the A-domain extracted by the pHMM of [Rausch et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC1253831/)
+
+**SIGNATURE**: 10 specificity-conferring residues as identified by [Stachelhaus et al.](https://pubmed.ncbi.nlm.nih.gov/10421756/) and [Challis et al.](https://pubmed.ncbi.nlm.nih.gov/10712928/)
+
+**SMILES**: chemical structure of substrate selected under field 3 in [SMILES](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html) format
+
+**EXT. SIGNATURE**: 34-residue extended active site signature used to by PARAS and PARASECT to make a prediction 
+
+
+### Understanding command line output
 
 The command
