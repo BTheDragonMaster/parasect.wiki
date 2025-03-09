@@ -58,8 +58,11 @@ Example JSON output:
                        {"probability":"0.046",
                         "substrate_name":"arginine",
                         "substrate_smiles":"C(C[C@@H](C(=O)O)N)CN=C(N)N"},
-                       ...]},
-...]
+                       ...
+                   ]
+    },
+...
+]
 ``` 
 
 ### Understanding command line output
