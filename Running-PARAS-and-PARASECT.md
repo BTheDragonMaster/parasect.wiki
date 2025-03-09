@@ -4,7 +4,7 @@ The easiest way to run PARAS and PARASECT is from our webpage at [paras.bioinfor
 
 ### Input data
 
-The input must be either in .fasta or .gbk format. .fasta files must contain protein sequences. The user can either upload an input file, or paste the contents of the file directly by selecting the 'Paste data' option. **Note that PARAS extracts A-domains from whole protein sequences, so the user does not need to extract A-domains prior to running PARAS.** Example input data can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data).
+The input must be either in .fasta or .gbk format. .fasta files must contain protein sequences. The user can either upload an input file, or paste the contents of the file directly by selecting the 'Paste data' option. **Note that the software extracts A-domains from whole protein sequences, so the user does not need to extract A-domains prior to running PARAS or PARASECT.** Example input data can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data).
 
 ### Settings
 
