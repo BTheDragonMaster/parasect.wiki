@@ -36,6 +36,31 @@ The field at the bottom consists of four buttons that copy the indicated sequenc
 | SMILES | chemical structure of substrate selected under field 3 in [SMILES](https://www.daylight.com/dayhtml/doc/theory/theory.smiles.html) format | 
 | EXT. SIGNATURE | 34-residue extended active site signature used to by PARAS and PARASECT to make a prediction |
 
+#### JSON output
+
+Users can also download all results in JSON format. This output is machine-readable, and is especially useful for large-scale analyses.
+
+Example JSON output:
+
+```
+[
+    {"domain_end":944,
+     "domain_extended_signature":"LDQIFDVFVSEMSLIVGGEVNAYGPTETTVEATA",
+     "domain_name":"dptA",
+     "domain_nr":1,
+     "domain_sequence":"KGVVVTHEGLATLAADQIRRYRTGPDARVLQFISPGFDVFVSELSMTLLSGGCLVIPPDGLTGRHLADFLAAEAVTTTSLTPGALATMPATDLPHLRTLIVGGEVCPPEIFDQWGRGRDIVNAYGPTETTVEATAWHRDGATHGPVPLGRPTLNRRGYVLDPALEPVPDGTTGELYLAGEGLARGYVAAPGPTAERFVADPFGPPGSRMYRTGDLVRRRSGGMLEFVGRADGQVKLRGFRIELGEVQAALTALPGVRQAGVLIREDRPGDPRLVGYIVPAPGAEPDAGELRAALARTLPPHMVPWALVPLPALPLTSNGKLDRAALPVPAARA",
+     "domain_signature":"DVSSIGAVEK",
+     "domain_start":611,
+     "predictions":[
+                       {"probability":"0.798",
+                        "substrate_name":"tryptophan",
+                        "substrate_smiles":"C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N"},
+                       {"probability":"0.046",
+                        "substrate_name":"arginine",
+                        "substrate_smiles":"C(C[C@@H](C(=O)O)N)CN=C(N)N"},
+                       ...]},
+...]
+``` 
 
 ### Understanding command line output
 
