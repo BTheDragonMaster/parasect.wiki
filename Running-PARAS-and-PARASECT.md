@@ -86,60 +86,66 @@ For more information, refer to [[Interpreting output]].
 
 ### Example runs
 
-Standard PARAS run:
-```
-paras -i example_input.fasta -o example_output
-```
-
-PARAS run using the model trained on 252 substrates (recommended if uncommon substrates are expected):
-
-```
-paras -i example_input.fasta -o example_output -all_substrates
-```
-
-Standard PARAS run from .gbk file (e.g. MIBiG cluster gbk or antiSMASH output):
-
-```
-paras -i example_input.gbk -f gbk -o example_output
-```
-
-
-
-PARAS run with structure-guided feature extraction:
-```
-paras -i example_input.fasta -o example_output -p
-```
-
-PARAS run reporting the top 10 predictions (instead of the standard 3):
-```
-paras -i example_input.fasta -o example_output -n 10
-```
-
-Standard PARASECT run:
-```
-parasect -i example_input.fasta -o example_output
-```
-
-PARASECT run with custom substrate names only:
-```
-parasect -i example_input.fasta -o example_output -exclude_standard_substrates -substrate_names kynurenine "3R-methylglutamic acid"
-```
-
-PARASECT run with custom SMILES and standard 34 substrates:
-```
-parasect -i example_input.fasta -o example_output -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F"
-```
-
-PARASECT run with custom SMILES only:
-```
-parasect -i example_input.fasta -o example_output -exclude_standard_substrates -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F"
-```
-
-
-Note: these runs will overwrite output from each previous step. Pass the -j argument with a label of your choice to produce separate files, e.g.:
+Note: runs will overwrite output from previous runs, unless the -j argument is passed with a label of the user's choice to produce separate files, e.g.:
 
 ```
 paras -i example_input.fasta -o example_output -j standard
 ```
+
+
+
+Standard PARAS run:
+```
+paras -i example_input.fasta -o example_output -j standard
+```
+
+PARAS run using the model trained on 252 substrates (recommended if uncommon substrates are expected):
+```
+paras -i example_input.fasta -o example_output -all_substrates -j all_substrates
+```
+
+Standard PARAS run from .gbk file (e.g. MIBiG cluster gbk or antiSMASH output):
+```
+paras -i example_input.gbk -f gbk -o example_output -j from_gbk
+```
+
+
+PARAS run with structure-guided feature extraction:
+```
+paras -i example_input.fasta -o example_output -p -j profile_alignment
+```
+
+PARAS run reporting the top 10 predictions (instead of the standard 3):
+```
+paras -i example_input.fasta -o example_output -n 10 -j 10_predictions
+```
+
+PARAS run saving additional output .fasta files:
+```
+paras -i example_input.fasta -o example_output -save_extended -save_domains -save_signatures -j save_files
+```
+
+Standard PARASECT run:
+```
+parasect -i example_input.fasta -o example_output -j standard
+```
+
+PARASECT run with custom substrate names only:
+```
+parasect -i example_input.fasta -o example_output -exclude_standard_substrates -substrate_names kynurenine "3R-methylglutamic acid" -j custom_substrates_only
+```
+
+PARASECT run with custom SMILES and standard 34 substrates:
+```
+parasect -i example_input.fasta -o example_output -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F" -j custom_smiles
+```
+
+PARASECT run with custom SMILES only:
+```
+parasect -i example_input.fasta -o example_output -exclude_standard_substrates -smiles "C1=CC(=CC=C1[C@@H](C(=O)O)N)F" -j custom_smiles_only
+```
+
+Expected output can be found [here](https://github.com/BTheDragonMaster/parasect/tree/master/paras/data/example_data/example_output).
+
 
 
