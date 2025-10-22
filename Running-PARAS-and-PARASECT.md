@@ -1,6 +1,6 @@
 ## Running PARAS and PARASECT on the web page
 
-The easiest way to run PARAS and PARASECT is from our webpage at [paras.bioinformatics.nl](paras.bioinformatics.nl). After clicking 'start predicting', the user selects one of the two available PARAS models (all substrates, trained on 252 different substrates; or common substrates, trained on 34 validated substrates), or the PARASECT model, and then uploads their data in either .fasta or .gbk format.
+The easiest way to run PARAS and PARASECT is from our webpage at [paras.bioinformatics.nl](paras.bioinformatics.nl). After clicking 'start predicting', the user selects one of the two available PARAS models (all substrates, trained on 278 different substrates; or common substrates, trained on 37 (PARAS) or 38 (PARASECT) validated substrates), or the PARASECT model, and then uploads their data in either .fasta or .gbk format.
 
 ### Input data
 
