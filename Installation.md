@@ -47,7 +47,7 @@ paras -i -i <path_to_your_input.fasta> -o <path_to_your_output_folder> -j struct
 
 PARASECT run with custom SMILES:
 ```
-parasect -i -i <path_to_your_input.fasta> -o <path_to_your_output_folder> -exclude_standard_substrates -j custom_smiles -smiles <path_to_your_smiles.tsv>
+parasect -i <path_to_your_input.fasta> -o <path_to_your_output_folder> -exclude_standard_substrates -j custom_smiles -smiles <path_to_your_smiles.tsv>
 ```
 
 PARASECT run with structure-guided feature extraction:
